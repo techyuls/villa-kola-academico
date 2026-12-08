@@ -10,7 +10,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 4 0 R >>
 endobj
 4 0 obj
-<< /Length 3779 >>
+<< /Length 3960 >>
 stream
 0.863 0.910 0.886 rg  40 793 515 1 re f
 0.149 0.443 0.357 rg BT /F2 9 Tf 1 0 0 1 40 806 Tm (VILLA KOLA LOGISTICS 360) Tj ET
@@ -38,10 +38,10 @@ stream
 0.961 0.973 0.965 rg 0.890 0.925 0.906 RG 0.7 w 390 458 164 40 re B
 0.090 0.227 0.204 rg BT /F2 9 Tf 1 0 0 1 399 482 Tm (Trazabilidad) Tj ET
 0.443 0.502 0.471 rg BT /F1 7 Tf 1 0 0 1 399 468 Tm (Kardex local y exportacion CSV.) Tj ET
-0.357 0.502 0.431 rg BT /F2 8 Tf 1 0 0 1 40 430 Tm (ARQUITECTURA PREPARADA) Tj ET
+0.357 0.502 0.431 rg BT /F2 8 Tf 1 0 0 1 40 430 Tm (PUBLICACION VERIFICADA) Tj ET
 0.961 0.973 0.965 rg 0.863 0.910 0.886 RG 0.7 w 40 378 150 38 re B
 0.090 0.227 0.204 rg BT /F2 8 Tf 1 0 0 1 48 401 Tm (GitHub Pages) Tj ET
-0.443 0.502 0.471 rg BT /F1 7 Tf 1 0 0 1 48 386 Tm (Portal + demo estatica) Tj ET
+0.443 0.502 0.471 rg BT /F1 7 Tf 1 0 0 1 48 386 Tm (Demo publica + portal) Tj ET
 0.431 0.667 0.553 rg BT /F2 13 Tf 1 0 0 1 195 390 Tm (>) Tj ET
 0.961 0.973 0.965 rg 0.863 0.910 0.886 RG 0.7 w 220 378 150 38 re B
 0.090 0.227 0.204 rg BT /F2 8 Tf 1 0 0 1 228 401 Tm (Demo academica) Tj ET
@@ -50,6 +50,7 @@ stream
 0.961 0.973 0.965 rg 0.863 0.910 0.886 RG 0.7 w 400 378 150 38 re B
 0.090 0.227 0.204 rg BT /F2 8 Tf 1 0 0 1 408 401 Tm (Apps Script /exec) Tj ET
 0.443 0.502 0.471 rg BT /F1 7 Tf 1 0 0 1 408 386 Tm (Opcional; URL pendiente) Tj ET
+0.322 0.467 0.404 rg BT /F1 6.5 Tf 1 0 0 1 40 359 Tm (Repositorio: github.com/techyuls/villa-kola-academico | App: techyuls.github.io/villa-kola-academico/ | Portal: /portal/) Tj ET
 0.357 0.502 0.431 rg BT /F2 8 Tf 1 0 0 1 40 347 Tm (EVOLUCION V1 A V2) Tj ET
 1.000 1.000 1.000 rg 0.863 0.910 0.886 RG 0.7 w 40 266 515 65 re B
 0.090 0.227 0.204 rg BT /F2 10 Tf 1 0 0 1 52 310 Tm (V1 | Consulta basica) Tj ET
@@ -84,7 +85,7 @@ stream
 0.949 0.973 0.957 rg 0.878 0.918 0.894 RG 0.7 w 40 619 515 35 re B
 0.090 0.227 0.204 rg BT /F2 8 Tf 1 0 0 1 49 641 Tm (Habitual) Tj ET
 0.353 0.439 0.400 rg BT /F1 8 Tf 1 0 0 1 161 641 Tm (Entrada +3; stock 5) Tj ET
-0.208 0.392 0.310 rg BT /F1 8 Tf 1 0 0 1 320 641 Tm (Aceptada: 5 > 8; movimiento anadido.) Tj ET
+0.208 0.392 0.310 rg BT /F1 8 Tf 1 0 0 1 320 641 Tm (Aceptada: saldo 8; movimiento anadido.) Tj ET
 1.000 1.000 1.000 rg 0.878 0.918 0.894 RG 0.7 w 40 577 515 35 re B
 0.090 0.227 0.204 rg BT /F2 8 Tf 1 0 0 1 49 599 Tm (Invalido) Tj ET
 0.353 0.439 0.400 rg BT /F1 8 Tf 1 0 0 1 161 599 Tm (Salida 6; stock 5) Tj ET
@@ -112,13 +113,13 @@ stream
 0.224 0.467 0.329 rg BT /F2 8 Tf 1 0 0 1 268 354 Tm (3/3 PASS; resultados guardados) Tj ET
 0.910 0.937 0.922 RG 0.4 w 40 347 m 555 347 l S
 0.204 0.310 0.271 rg BT /F2 8 Tf 1 0 0 1 48 335 Tm (Publicacion e instrucciones | 3) Tj ET
-0.643 0.404 0.125 rg BT /F2 8 Tf 1 0 0 1 268 335 Tm (Preparado; URL final pendiente) Tj ET
+0.643 0.404 0.125 rg BT /F2 8 Tf 1 0 0 1 268 335 Tm (Repositorio + Pages publicados) Tj ET
 0.910 0.937 0.922 RG 0.4 w 40 328 m 555 328 l S
 1.000 0.969 0.910 rg 0.894 0.710 0.373 RG 0.7 w 40 222 515 74 re B
 0.541 0.408 0.176 rg BT /F2 8 Tf 1 0 0 1 52 276 Tm (LIMITACIONES VERIFICADAS) Tj ET
 0.439 0.361 0.227 rg BT /F1 7 Tf 1 0 0 1 52 259 Tm (Los archivos Apps Script del RAR tienen 0 bytes. El JSON n8n declara nodos y referencias) Tj ET
-0.439 0.361 0.227 rg BT /F1 7 Tf 1 0 0 1 52 246 Tm (a credenciales, no una ejecucion comprobada. No se incluye el export ni se publica URL.) Tj ET
-0.439 0.361 0.227 rg BT /F1 7 Tf 1 0 0 1 52 233 Tm (El boton /exec queda inactivo hasta disponer de despliegue academico aislado y autorizado.) Tj ET
+0.439 0.361 0.227 rg BT /F1 7 Tf 1 0 0 1 52 246 Tm (a credenciales, no una ejecucion comprobada. No se incluye el export ni URL de produccion.) Tj ET
+0.439 0.361 0.227 rg BT /F1 7 Tf 1 0 0 1 52 233 Tm (GitHub Pages esta activo; el boton /exec sigue inactivo sin URL academica autorizada.) Tj ET
 0.443 0.502 0.471 rg BT /F1 7 Tf 1 0 0 1 40 198 Tm (La aplicacion y las pruebas locales no prueban Apps Script, Google Sheets ni n8n.) Tj ET
 0.863 0.910 0.886 RG 0.7 w 40 37 m 555 37 l S
 0.529 0.584 0.557 rg BT /F1 7 Tf 1 0 0 1 40 23 Tm (Datos sinteticos - sin acceso a produccion) Tj ET
@@ -138,12 +139,12 @@ xref
 0000000077 00000 n 
 0000000140 00000 n 
 0000000276 00000 n 
-0000004107 00000 n 
-0000004243 00000 n 
-0000008905 00000 n 
-0000009002 00000 n 
+0000004288 00000 n 
+0000004424 00000 n 
+0000009086 00000 n 
+0000009183 00000 n 
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-9104
+9285
 %%EOF

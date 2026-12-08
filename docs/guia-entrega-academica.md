@@ -2,33 +2,21 @@
 
 ## Decisión de publicación
 
-**Modalidad elegida:** repositorio de código en GitHub y aplicación estática en GitHub Pages. **Vercel no se usa:** no es necesario para esta demo estática. El paquete está preparado, pero todavía no está publicado.
+**Modalidad elegida:** repositorio de código en GitHub y aplicación estática en GitHub Pages. El repositorio y el sitio ya están publicados. **Vercel no se usa:** no es necesario para esta demo estática.
 
 ## Qué va a cada lugar
 
 | Lugar | Qué subir o compartir | Estado |
 |---|---|---|
-| Repositorio GitHub | El contenido de la carpeta `villa-kola-academico`: aplicación, portal, datos sintéticos, pruebas, documentos y commits V1/V2. | Preparado localmente; falta crear y publicar el repositorio. |
-| GitHub Pages | La raíz del repositorio publica la demo (`index.html`). El portal de acceso está en `/portal/`. | Preparado; falta activar Pages y obtener la URL pública. |
+| Repositorio GitHub | Código de la aplicación, portal, datos sintéticos, pruebas, documentos y commits V1/V2. | Publicado en `techyuls/villa-kola-academico`. |
+| GitHub Pages | La raíz del repositorio publica la demo (`index.html`). El portal está en `/portal/`. | Publicado y verificado; ambos enlaces abren. |
 | Vercel | Nada. No se requiere para esta modalidad. | No usado. |
-| Aula virtual | URL pública de GitHub Pages, URL del repositorio, ficha PDF y captura real de la aplicación. Se puede adjuntar también el ZIP como respaldo. | Links y captura pendientes de publicación/obtención. |
+| Aula virtual | URL pública de GitHub Pages, URL del repositorio, ficha PDF y captura real de la aplicación. Se puede adjuntar también el ZIP como respaldo. | Enlaces disponibles; falta adjuntar la captura PNG de la aplicación. |
 | Google Apps Script | Solo una implementación académica independiente, si se prepara y autoriza. La URL debe terminar en `/exec`. | Sin URL; el botón del portal queda desactivado. |
 
-## Cómo publicar sin perder el historial V1/V2
+## Enlaces publicados y alcance de Apps Script
 
-1. Cree en GitHub un repositorio vacío, sin inicializar README ni licencia.
-2. Extraiga `Villa-Kola-Academico.zip`, abra la carpeta `villa-kola-academico` y use el repositorio Git incluido.
-3. En una terminal abierta en esa carpeta, vincúlela y publique la rama `main`:
-
-   ```text
-   git remote add origin https://github.com/<usuario>/<repositorio>.git
-   git push -u origin main
-   ```
-
-   Sustituya los dos valores entre `< >` por los datos del repositorio que usted cree. No son enlaces reales.
-
-4. En GitHub, abra **Settings → Pages**, elija **Deploy from a branch**, seleccione `main` y la carpeta raíz (`/(root)`).
-5. Comparta el enlace del sitio que GitHub genere. La demo estará en la raíz; el portal, en `/portal/`.
+El repositorio y GitHub Pages ya están publicados en los enlaces siguientes. No necesita crear otro repositorio ni configurar Vercel. Si existe y está autorizada una implementación académica de Apps Script, coloque su URL `/exec` en `portal/config.js` y vuelva a publicar. Sin URL, el botón permanece desactivado.
 
 No suba el Excel original, el RAR original ni el JSON original de n8n. El flujo n8n contiene referencias de credenciales y una URL de Apps Script; la demo no necesita esos datos.
 
@@ -44,9 +32,9 @@ No suba el Excel original, el RAR original ni el JSON original de n8n. El flujo 
 
 ## 2. Enlaces que deben entregarse
 
-- **Repositorio GitHub:** pendiente. Completar con `https://github.com/<usuario>/<repositorio>` después de publicar.
-- **Aplicación GitHub Pages:** pendiente. Completar con la URL pública que entregue GitHub.
-- **Portal GitHub Pages:** la URL anterior seguida por `/portal/`.
+- **Repositorio GitHub:** https://github.com/techyuls/villa-kola-academico
+- **Aplicación GitHub Pages:** https://techyuls.github.io/villa-kola-academico/
+- **Portal GitHub Pages:** https://techyuls.github.io/villa-kola-academico/portal/
 - **Vercel:** no aplica a la modalidad elegida.
 - **Apps Script académico `/exec`:** no disponible. No inventar URL. Si no se despliega una copia aislada, entregar la demo de Pages y dejar desactivado el botón del portal.
 
@@ -72,12 +60,12 @@ Las pruebas locales se ejecutaron con Node.js 24.22.0 el 8 de diciembre de 2026;
 
 El resultado está en `docs/resultados-pruebas.json`; para repetirlo, ejecutar `node tests/run-tests.js` en la carpeta del proyecto.
 
-**Captura real requerida y pendiente:** la interfaz de navegador de esta sesión rechazó abrir el archivo local, por lo que no se generó una captura de pantalla verificable. Para completar este requisito, abra la demo, registre una entrada de 3 unidades para `BEB-001` en Central (en la pantalla el saldo inicial es 48 y debe quedar 51), y capture la pantalla mostrando indicadores, inventario y el nuevo movimiento. Guarde la imagen como `docs/captura-app.png`, añádala al repositorio y adjúntela en el aula virtual. No use una imagen conceptual como evidencia.
+**Evidencia verificada en la aplicación publicada:** se registró una entrada sintética de 3 unidades para `BEB-001` en Central; el saldo visible cambió de 48 a 51 y se agregó el movimiento al kardex. Falta guardar esa vista como `docs/captura-app.png`, añadirla al repositorio y adjuntarla en el aula virtual. No use una imagen conceptual como evidencia.
 
 ## Lista final antes de enviar al docente
 
-- [ ] Repositorio GitHub creado y accesible para el docente.
-- [ ] GitHub Pages publicado; enlaces reales escritos en esta guía.
+- [x] Repositorio GitHub creado y accesible para el docente.
+- [x] GitHub Pages publicado; enlaces reales escritos en esta guía.
 - [ ] Captura real `docs/captura-app.png` agregada al repo y al aula.
 - [ ] Ficha académica PDF de dos páginas adjunta.
 - [ ] ZIP entregado como respaldo si el aula acepta archivos.

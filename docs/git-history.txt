@@ -1,4 +1,6 @@
-1cc1f54 Record the verified three-case test run
-bc4e406 Exclude rendered review previews from delivery
-447a9b9 V2: validated movements and replenishment demo
-ddada16 V1: inventory consultation baseline
+Remote GitHub history:
+2f63a776 README baseline
+2143f491 V1: inventory consultation baseline
+f22bc945 V2: validated movements and replenishment demo
+Local delivery documentation updates are committed separately; see `git log`.
+

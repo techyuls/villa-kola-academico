@@ -32,9 +32,8 @@ Esta entrega es una demostración de interfaz independiente. No llama a Google S
 
 ## Historial V1 y V2
 
-El historial local registra V1 (consulta de inventario) y V2 (movimientos validados, reposición y mejora de la demostración). `history/v1/` conserva el código de la primera versión y `docs/historial-prompts.md` documenta los prompts y el cambio verificable. Los commits locales completos están incluidos en el ZIP de entrega.
+El historial local registra V1 (consulta de inventario) y V2 (movimientos validados, reposición y mejora de la demostración). `history/v1/` conserva el código de la primera versión y `docs/historial-prompts.md` documenta los prompts y el cambio verificable. `docs/git-history.txt` registra los commits locales reales; el ZIP incluye los códigos V1/V2 y los prompts, sin la carpeta interna de Git.
 
 ## Paquete para la tarea
 
 La guía separa qué subir a GitHub Pages y qué adjuntar en el aula virtual. Revise `docs/guia-entrega-academica.pdf` (para entregar) o `docs/guia-entrega-academica.docx` (editable), y la versión Markdown dentro de `docs/`.
-

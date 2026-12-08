@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-08T21:37:27.267Z",
+  "total": 3,
+  "passed": 3,
+  "results": [
+    {
+      "name": "Habitual: registrar entrada válida",
+      "passed": true,
+      "detail": "stock 5→8; 1 movimiento; estado original intacto"
+    },
+    {
+      "name": "Inválido: impedir salida superior al stock",
+      "passed": true,
+      "detail": "salida de 6 rechazada; stock sigue en 5; no se añadió movimiento"
+    },
+    {
+      "name": "Mejora V2: alertar y proponer reposición",
+      "passed": true,
+      "detail": "1 alerta; reponer 7 para llegar al objetivo 9; fracción 1.5 rechazada"
+    }
+  ]
+}

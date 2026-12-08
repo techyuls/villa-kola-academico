@@ -1,0 +1,149 @@
+%PDF-1.4
+%VillaKolaAcademic
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 3779 >>
+stream
+0.863 0.910 0.886 rg  40 793 515 1 re f
+0.149 0.443 0.357 rg BT /F2 9 Tf 1 0 0 1 40 806 Tm (VILLA KOLA LOGISTICS 360) Tj ET
+0.380 0.475 0.427 rg BT /F2 8 Tf 1 0 0 1 372 806 Tm (FICHA ACADEMICA - PROYECTO APLICADO) Tj ET
+0.357 0.502 0.431 rg BT /F2 8 Tf 1 0 0 1 40 750 Tm (GESTION DE INVENTARIO | VERSION ACADEMICA) Tj ET
+0.090 0.227 0.204 rg BT /F2 29 Tf 1 0 0 1 40 708 Tm (Inventario visible.) Tj ET
+0.263 0.549 0.451 rg BT /F2 29 Tf 1 0 0 1 40 674 Tm (Movimientos bajo control.) Tj ET
+0.384 0.459 0.424 rg BT /F1 11 Tf 1 0 0 1 40 645 Tm (Demo web estatica para existencias, reposicion y trazabilidad.) Tj ET
+0.384 0.459 0.424 rg BT /F1 11 Tf 1 0 0 1 40 628 Tm (Flujo aislado con registros de prueba completamente sinteticos.) Tj ET
+0.949 0.973 0.957 rg 0.863 0.910 0.886 RG 0.7 w 40 540 247 68 re B
+0.357 0.502 0.431 rg BT /F2 8 Tf 1 0 0 1 54 587 Tm (PROBLEMA) Tj ET
+0.204 0.310 0.271 rg BT /F1 9 Tf 1 0 0 1 54 567 Tm (La operacion requiere detectar faltantes) Tj ET
+0.204 0.310 0.271 rg BT /F1 9 Tf 1 0 0 1 54 552 Tm (y conservar el historial de cambios.) Tj ET
+1.000 1.000 1.000 rg 0.863 0.910 0.886 RG 0.7 w 300 540 255 68 re B
+0.357 0.502 0.431 rg BT /F2 8 Tf 1 0 0 1 314 587 Tm (UTILIDAD) Tj ET
+0.204 0.310 0.271 rg BT /F1 9 Tf 1 0 0 1 314 567 Tm (Resume existencias, detecta minimos y) Tj ET
+0.204 0.310 0.271 rg BT /F1 9 Tf 1 0 0 1 314 552 Tm (registra entradas y salidas validadas.) Tj ET
+0.357 0.502 0.431 rg BT /F2 8 Tf 1 0 0 1 40 511 Tm (FUNCIONES) Tj ET
+0.961 0.973 0.965 rg 0.890 0.925 0.906 RG 0.7 w 40 458 164 40 re B
+0.090 0.227 0.204 rg BT /F2 9 Tf 1 0 0 1 49 482 Tm (Inventario) Tj ET
+0.443 0.502 0.471 rg BT /F1 7 Tf 1 0 0 1 49 468 Tm (Consulta por SKU y almacen.) Tj ET
+0.961 0.973 0.965 rg 0.890 0.925 0.906 RG 0.7 w 215 458 164 40 re B
+0.090 0.227 0.204 rg BT /F2 9 Tf 1 0 0 1 224 482 Tm (Validacion) Tj ET
+0.443 0.502 0.471 rg BT /F1 7 Tf 1 0 0 1 224 468 Tm (Entero positivo; salida limitada al stock.) Tj ET
+0.961 0.973 0.965 rg 0.890 0.925 0.906 RG 0.7 w 390 458 164 40 re B
+0.090 0.227 0.204 rg BT /F2 9 Tf 1 0 0 1 399 482 Tm (Trazabilidad) Tj ET
+0.443 0.502 0.471 rg BT /F1 7 Tf 1 0 0 1 399 468 Tm (Kardex local y exportacion CSV.) Tj ET
+0.357 0.502 0.431 rg BT /F2 8 Tf 1 0 0 1 40 430 Tm (ARQUITECTURA PREPARADA) Tj ET
+0.961 0.973 0.965 rg 0.863 0.910 0.886 RG 0.7 w 40 378 150 38 re B
+0.090 0.227 0.204 rg BT /F2 8 Tf 1 0 0 1 48 401 Tm (GitHub Pages) Tj ET
+0.443 0.502 0.471 rg BT /F1 7 Tf 1 0 0 1 48 386 Tm (Portal + demo estatica) Tj ET
+0.431 0.667 0.553 rg BT /F2 13 Tf 1 0 0 1 195 390 Tm (>) Tj ET
+0.961 0.973 0.965 rg 0.863 0.910 0.886 RG 0.7 w 220 378 150 38 re B
+0.090 0.227 0.204 rg BT /F2 8 Tf 1 0 0 1 228 401 Tm (Demo academica) Tj ET
+0.443 0.502 0.471 rg BT /F1 7 Tf 1 0 0 1 228 386 Tm (Datos ficticios locales) Tj ET
+0.431 0.667 0.553 rg BT /F2 13 Tf 1 0 0 1 375 390 Tm (>) Tj ET
+0.961 0.973 0.965 rg 0.863 0.910 0.886 RG 0.7 w 400 378 150 38 re B
+0.090 0.227 0.204 rg BT /F2 8 Tf 1 0 0 1 408 401 Tm (Apps Script /exec) Tj ET
+0.443 0.502 0.471 rg BT /F1 7 Tf 1 0 0 1 408 386 Tm (Opcional; URL pendiente) Tj ET
+0.357 0.502 0.431 rg BT /F2 8 Tf 1 0 0 1 40 347 Tm (EVOLUCION V1 A V2) Tj ET
+1.000 1.000 1.000 rg 0.863 0.910 0.886 RG 0.7 w 40 266 515 65 re B
+0.090 0.227 0.204 rg BT /F2 10 Tf 1 0 0 1 52 310 Tm (V1 | Consulta basica) Tj ET
+0.384 0.459 0.424 rg BT /F1 8 Tf 1 0 0 1 52 293 Tm (Indicadores, busqueda, tabla y estado normal / bajo / agotado.) Tj ET
+0.863 0.910 0.886 RG 0.7 w 52 284 m 543 284 l S
+0.149 0.443 0.357 rg BT /F2 9 Tf 1 0 0 1 52 270 Tm (V2 | Movimientos, reglas de stock, kardex, reposicion y CSV.) Tj ET
+0.863 0.910 0.886 RG 0.7 w 40 37 m 555 37 l S
+0.529 0.584 0.557 rg BT /F1 7 Tf 1 0 0 1 40 23 Tm (Datos sinteticos - sin acceso a produccion) Tj ET
+0.322 0.467 0.404 rg BT /F2 8 Tf 1 0 0 1 535 23 Tm (1 / 2) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4610 >>
+stream
+0.863 0.910 0.886 rg  40 793 515 1 re f
+0.149 0.443 0.357 rg BT /F2 9 Tf 1 0 0 1 40 806 Tm (VILLA KOLA LOGISTICS 360) Tj ET
+0.380 0.475 0.427 rg BT /F2 8 Tf 1 0 0 1 372 806 Tm (VALIDACION - ALCANCE - ENTREGA) Tj ET
+0.090 0.227 0.204 rg BT /F2 21 Tf 1 0 0 1 40 748 Tm (Pruebas funcionales) Tj ET
+0.953 0.973 0.961 rg  40 695 160 35 re f
+0.149 0.443 0.357 rg BT /F2 16 Tf 1 0 0 1 53 710 Tm (3 / 3) Tj ET
+0.443 0.502 0.471 rg BT /F1 7 Tf 1 0 0 1 53 699 Tm (pruebas locales aprobadas) Tj ET
+0.953 0.973 0.961 rg  217 695 160 35 re f
+0.149 0.443 0.357 rg BT /F2 16 Tf 1 0 0 1 230 710 Tm (0) Tj ET
+0.443 0.502 0.471 rg BT /F1 7 Tf 1 0 0 1 230 699 Tm (salidas invalidas registradas) Tj ET
+0.953 0.973 0.961 rg  394 695 161 35 re f
+0.149 0.443 0.357 rg BT /F2 16 Tf 1 0 0 1 407 710 Tm (7) Tj ET
+0.443 0.502 0.471 rg BT /F1 7 Tf 1 0 0 1 407 699 Tm (unidades de reposicion sugeridas) Tj ET
+0.357 0.502 0.431 rg BT /F2 8 Tf 1 0 0 1 40 670 Tm (CASOS EJECUTADOS) Tj ET
+0.949 0.973 0.957 rg 0.878 0.918 0.894 RG 0.7 w 40 619 515 35 re B
+0.090 0.227 0.204 rg BT /F2 8 Tf 1 0 0 1 49 641 Tm (Habitual) Tj ET
+0.353 0.439 0.400 rg BT /F1 8 Tf 1 0 0 1 161 641 Tm (Entrada +3; stock 5) Tj ET
+0.208 0.392 0.310 rg BT /F1 8 Tf 1 0 0 1 320 641 Tm (Aceptada: 5 > 8; movimiento anadido.) Tj ET
+1.000 1.000 1.000 rg 0.878 0.918 0.894 RG 0.7 w 40 577 515 35 re B
+0.090 0.227 0.204 rg BT /F2 8 Tf 1 0 0 1 49 599 Tm (Invalido) Tj ET
+0.353 0.439 0.400 rg BT /F1 8 Tf 1 0 0 1 161 599 Tm (Salida 6; stock 5) Tj ET
+0.208 0.392 0.310 rg BT /F1 8 Tf 1 0 0 1 320 599 Tm (Rechazada: saldo 5; sin movimiento.) Tj ET
+1.000 1.000 1.000 rg 0.878 0.918 0.894 RG 0.7 w 40 535 515 35 re B
+0.090 0.227 0.204 rg BT /F2 8 Tf 1 0 0 1 49 557 Tm (Mejora V2) Tj ET
+0.353 0.439 0.400 rg BT /F1 8 Tf 1 0 0 1 161 557 Tm (Stock 2; min 5; obj 9) Tj ET
+0.208 0.392 0.310 rg BT /F1 8 Tf 1 0 0 1 320 557 Tm (Alerta de 7; cantidad 1.5 rechazada.) Tj ET
+0.357 0.502 0.431 rg BT /F2 8 Tf 1 0 0 1 40 509 Tm (PROMPTS REGISTRADOS EN ESTA SESION) Tj ET
+0.322 0.416 0.373 rg BT /F1 8 Tf 1 0 0 1 40 491 Tm (V1: Demo academica aislada; datos sinteticos; indicadores, tabla filtrable y estados;) Tj ET
+0.322 0.416 0.373 rg BT /F1 8 Tf 1 0 0 1 40 477 Tm (sin conexiones ni credenciales inventadas.) Tj ET
+0.322 0.416 0.373 rg BT /F1 8 Tf 1 0 0 1 40 457 Tm (V2: Validar entradas/salidas, stock suficiente, kardex, reposicion y CSV;) Tj ET
+0.322 0.416 0.373 rg BT /F1 8 Tf 1 0 0 1 40 443 Tm (mantener aislamiento de produccion.) Tj ET
+0.357 0.502 0.431 rg BT /F2 8 Tf 1 0 0 1 40 430 Tm (ALINEACION CON LA RUBRICA DE 20 PUNTOS) Tj ET
+0.204 0.310 0.271 rg BT /F2 8 Tf 1 0 0 1 48 411 Tm (Problema y utilidad | 4) Tj ET
+0.224 0.467 0.329 rg BT /F2 8 Tf 1 0 0 1 268 411 Tm (Documentado) Tj ET
+0.910 0.937 0.922 RG 0.4 w 40 404 m 555 404 l S
+0.204 0.310 0.271 rg BT /F2 8 Tf 1 0 0 1 48 392 Tm (Funcionamiento y validaciones | 6) Tj ET
+0.224 0.467 0.329 rg BT /F2 8 Tf 1 0 0 1 268 392 Tm (Demo local implementada) Tj ET
+0.910 0.937 0.922 RG 0.4 w 40 385 m 555 385 l S
+0.204 0.310 0.271 rg BT /F2 8 Tf 1 0 0 1 48 373 Tm (Desarrollo con Codex | 4) Tj ET
+0.224 0.467 0.329 rg BT /F2 8 Tf 1 0 0 1 268 373 Tm (Prompts V1/V2 e iteracion registrados) Tj ET
+0.910 0.937 0.922 RG 0.4 w 40 366 m 555 366 l S
+0.204 0.310 0.271 rg BT /F2 8 Tf 1 0 0 1 48 354 Tm (Tres pruebas | 3) Tj ET
+0.224 0.467 0.329 rg BT /F2 8 Tf 1 0 0 1 268 354 Tm (3/3 PASS; resultados guardados) Tj ET
+0.910 0.937 0.922 RG 0.4 w 40 347 m 555 347 l S
+0.204 0.310 0.271 rg BT /F2 8 Tf 1 0 0 1 48 335 Tm (Publicacion e instrucciones | 3) Tj ET
+0.643 0.404 0.125 rg BT /F2 8 Tf 1 0 0 1 268 335 Tm (Preparado; URL final pendiente) Tj ET
+0.910 0.937 0.922 RG 0.4 w 40 328 m 555 328 l S
+1.000 0.969 0.910 rg 0.894 0.710 0.373 RG 0.7 w 40 222 515 74 re B
+0.541 0.408 0.176 rg BT /F2 8 Tf 1 0 0 1 52 276 Tm (LIMITACIONES VERIFICADAS) Tj ET
+0.439 0.361 0.227 rg BT /F1 7 Tf 1 0 0 1 52 259 Tm (Los archivos Apps Script del RAR tienen 0 bytes. El JSON n8n declara nodos y referencias) Tj ET
+0.439 0.361 0.227 rg BT /F1 7 Tf 1 0 0 1 52 246 Tm (a credenciales, no una ejecucion comprobada. No se incluye el export ni se publica URL.) Tj ET
+0.439 0.361 0.227 rg BT /F1 7 Tf 1 0 0 1 52 233 Tm (El boton /exec queda inactivo hasta disponer de despliegue academico aislado y autorizado.) Tj ET
+0.443 0.502 0.471 rg BT /F1 7 Tf 1 0 0 1 40 198 Tm (La aplicacion y las pruebas locales no prueban Apps Script, Google Sheets ni n8n.) Tj ET
+0.863 0.910 0.886 RG 0.7 w 40 37 m 555 37 l S
+0.529 0.584 0.557 rg BT /F1 7 Tf 1 0 0 1 40 23 Tm (Datos sinteticos - sin acceso a produccion) Tj ET
+0.322 0.467 0.404 rg BT /F2 8 Tf 1 0 0 1 535 23 Tm (2 / 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000028 00000 n 
+0000000077 00000 n 
+0000000140 00000 n 
+0000000276 00000 n 
+0000004107 00000 n 
+0000004243 00000 n 
+0000008905 00000 n 
+0000009002 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+9104
+%%EOF

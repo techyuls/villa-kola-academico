@@ -1,0 +1,5 @@
+id,tipo,sku,almacen,cantidad,referencia,fecha
+MOV-DEMO-01,salida,BEB-001,Central,4,DESP-DEMO-030,2026-12-08
+MOV-DEMO-02,entrada,BEB-002,Norte,8,OC-DEMO-103,2026-12-08
+MOV-DEMO-03,salida,BEB-004,Sur,6,DESP-DEMO-031,2026-12-08
+MOV-DEMO-04,entrada,BEB-001,Central,12,OC-DEMO-104,2026-12-08
